@@ -347,15 +347,121 @@ a:hover {
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 2rem 2.75rem;
-  padding: 1.75rem 0;
-  border-bottom: 1px solid var(--border);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.card-grid--two {
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .card-grid .card {
   padding: 0;
   border-bottom: 0;
+}
+
+/* Modern editorial hairline tiles */
+.tile {
+  background: var(--subtle-bg);
+  border: 1px solid var(--border);
+  padding: 1.5rem 1.65rem;
+}
+
+.tile__kicker {
+  font-family: var(--font-nav);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.45rem;
+}
+
+.tile h3 {
+  margin: 0 0 0.65rem;
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.tile p {
+  font-size: 15.5px;
+  line-height: 23.5px;
+  margin: 0 0 0.75rem;
+}
+
+.tile p:last-child,
+.tile ul:last-child {
+  margin-bottom: 0;
+}
+
+.tile ul {
+  margin: 0.25rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.tile li {
+  font-size: 15.5px;
+  line-height: 23px;
+  margin-bottom: 0.45rem;
+}
+
+/* At-a-glance highlight strip */
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 0.25rem 0 2.25rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.highlight-item {
+  border: 1px solid var(--border);
+  background: var(--subtle-bg);
+  padding: 1.15rem 1rem;
+  text-align: center;
+}
+
+.highlight-item__title {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 0.3rem;
+}
+
+.highlight-item__sub {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--muted);
+}
+
+/* Clean 2-column amenity checklist */
+.checklist ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem 2.25rem;
+}
+
+.checklist li {
+  position: relative;
+  padding-left: 1.35rem;
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--text);
+}
+
+.checklist li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: #999999;
 }
 
 /* Status badges — subtle editorial pills */
@@ -638,6 +744,13 @@ a:hover {
   .gallery,
   .gallery--two {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .highlight-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card-grid--two,
+  .checklist ul {
+    grid-template-columns: 1fr;
   }
   .feature {
     grid-template-columns: 1fr;

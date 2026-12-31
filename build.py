@@ -198,8 +198,29 @@ def render_body(body: str) -> str:
                 inner = render_body("\n".join(block_lines))
                 out.append(f'<section class="card">{inner}</section>')
             elif header.startswith("grid"):
+                cols_cls = " card-grid--two" if "2" in header else ""
                 inner = render_body("\n".join(block_lines))
-                out.append(f'<div class="card-grid">{inner}</div>')
+                out.append(f'<div class="card-grid{cols_cls}">{inner}</div>')
+            elif header.startswith("tile"):
+                m_kicker = re.search(r'kicker="([^"]+)"', header)
+                kicker_html = f'<div class="tile__kicker">{html.escape(m_kicker.group(1))}</div>' if m_kicker else ""
+                inner = render_body("\n".join(block_lines))
+                out.append(f'<div class="tile">{kicker_html}{inner}</div>')
+            elif header.startswith("highlights"):
+                cards: list[str] = []
+                for hl in block_lines:
+                    parts = [p.strip() for p in hl.split("|")]
+                    if len(parts) >= 2:
+                        cards.append(
+                            f'<div class="highlight-item">'
+                            f'<div class="highlight-item__title">{html.escape(parts[0])}</div>'
+                            f'<div class="highlight-item__sub">{html.escape(parts[1])}</div>'
+                            f"</div>"
+                        )
+                out.append(f'<div class="highlight-grid">{"".join(cards)}</div>')
+            elif header.startswith("checklist"):
+                inner = render_markdown_lines(block_lines)
+                out.append(f'<div class="checklist">{inner}</div>')
             elif header.startswith("scores"):
                 cards: list[str] = []
                 for sl in block_lines:
