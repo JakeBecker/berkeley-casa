@@ -2,23 +2,22 @@
 title: Rooms
 lang: en
 hero_image: assets/images/1544329480.jpg
-hero_title: Rooms
-hero_subtitle: Three fully furnished private bedrooms — each with its own climate control and keyed lock.
+hero_title: Rooms for rent
 description: Explore the three furnished bedrooms at Quail House in North Berkeley. Bedroom 3 is available now for $1,600/month.
 ---
 
 :::room
-## Bedroom 3 — Larger Floor Plan, Separate Bathroom
+## Bedroom 3, separate bathroom, larger floor plan. Fully furnished.
 
 :::badge available
-Available now! — $1,600/month (utilities & gigabit fiber included)
+Available now! $1,600/month — utilities & gigabit fiber included
 :::
 
-**The largest bedroom!** This room has a bed that converts between twin and king sizes, so you can decide how to configure your room. It comes furnished with mattresses for either size, a large closet with full-size mirrors, a desk, and an office chair.
+The largest bedroom! This one has a bed that converts between twin and king sizes, so you can decide how to configure your room. It comes furnished with mattresses for either size use. Also comes with a large closet with full-size mirrors, desk, and office chair.
 
-The bathroom is just across the hall and shared, but because the other two bedrooms each have their own attached bathroom, this bathroom is primarily for Bedroom 3's occupant. It includes a shower, **Toto washlet**, and ample storage.
+The bathroom is separated and shared, but because the other two bedrooms have their own bathrooms, this bathroom will be primarily for this occupant's use. Bathroom has a Toto washlet and ample storage.
 
-- **Lease terms:** 3-month minimum, then month-to-month · $1,600 security deposit · Rental references not required · Single occupancy · No pets · No smoking indoors.
+Lease terms: 3-month minimum, then month-to-month. $1,600 security deposit. Rental references not required. Single occupancy; no pets; no smoking indoors.
 
 :::gallery
 ![Bedroom 3 — convertible twin/king bed](assets/images/dsc03772.jpg)
@@ -30,13 +29,13 @@ The bathroom is just across the hall and shared, but because the other two bedro
 :::
 
 :::room
-## Bedroom 1 — Attached Private Bathroom
+## Bedroom 1, attached bathroom. Fully furnished.
 
 :::badge taken
-Taken
+Taken!
 :::
 
-Fully furnished. Includes a private, attached bathroom, twin bed with memory foam mattress, desk, office chair, and built-in closet with a full-length mirror. Bathroom has a Toto washlet and ample storage.
+Includes a private, attached bathroom, twin bed with memory foam mattress, desk, office chair, and built-in closet with a full length mirror. Bathroom has a Toto washlet and ample storage.
 
 :::gallery
 ![Bedroom 1 — bed and desk](assets/images/dsc03823.jpg)
@@ -46,13 +45,13 @@ Fully furnished. Includes a private, attached bathroom, twin bed with memory foa
 :::
 
 :::room
-## Bedroom 2 — Attached Private Bathroom & Private Entrance
+## Bedroom 2, attached bathroom, private entrance. Fully furnished.
 
 :::badge taken
-Taken
+Taken!
 :::
 
-Fully furnished. Includes a private, attached bathroom, twin bed with memory foam mattress, desk, office chair, and built-in closet with a full-length mirror. A private entrance connects this bedroom directly to the backyard. Bathroom has a Toto washlet and ample storage.
+Includes a private, attached bathroom, twin bed with memory foam mattress, desk, office chair, and built-in closet with a full length mirror. A private entrance connects this bedroom directly to the backyard. Bathroom has a Toto washlet and ample storage.
 
 :::gallery
 ![Bedroom 2 — room view](assets/images/dsc03725.jpg)

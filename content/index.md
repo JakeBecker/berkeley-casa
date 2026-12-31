@@ -53,3 +53,8 @@ Each bedroom is fully furnished, so you can be immediately at home without even 
 
 The kitchen comes stocked with cookware and cutlery, ready to use with the induction range. It also features a spacious pantry and a refrigerator with cold water dispenser.
 :::
+
+:::cta
+## Interested in seeing Quail House?
+We're available 7 days a week for tours (in person or video). English and Japanese spoken.
+:::

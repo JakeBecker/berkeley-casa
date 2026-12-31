@@ -146,7 +146,7 @@ a:hover {
 
 .hero {
   position: relative;
-  min-height: 300px;
+  min-height: 460px;
   display: grid;
   place-items: center;
   text-align: center;
@@ -154,7 +154,7 @@ a:hover {
   background-color: #2c2c2c;
   background-size: cover;
   background-position: center;
-  padding: 3.5rem 1.5rem;
+  padding: 4rem 1.5rem;
 }
 
 .hero--home {
@@ -231,11 +231,11 @@ a:hover {
 
 .main-content h2 {
   font-family: var(--font-serif);
-  font-size: clamp(1.35rem, 2.2vw, 1.6rem);
+  font-size: 24px;
   font-weight: 700;
   color: var(--heading);
-  margin: 2rem 0 0.75rem;
-  line-height: 1.28;
+  margin: 2rem 0 15px;
+  line-height: 28.8px;
 }
 
 .main-content h2:first-child {
@@ -244,14 +244,18 @@ a:hover {
 
 .main-content h3 {
   font-family: var(--font-serif);
-  font-size: 1.18rem;
+  font-size: 19px;
   font-weight: 700;
   color: var(--heading);
   margin: 1.4rem 0 0.55rem;
 }
 
 .main-content p {
-  margin: 0 0 1rem;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--text);
+  margin: 0 0 1.15rem;
 }
 
 .main-content p:last-child {
@@ -378,16 +382,16 @@ a:hover {
   color: var(--slate-fg);
 }
 
-/* Photo galleries — sharp crisp tiles */
+/* Photo galleries — exact Weebly 3-column full-width grid */
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 0.85rem;
-  margin: 1.35rem 0 0.5rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 1.5rem 0 0.5rem;
 }
 
 .gallery--two {
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .gallery__item {
@@ -398,7 +402,7 @@ a:hover {
 
 .gallery__item img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
   cursor: zoom-in;
   transition: transform 0.22s ease, opacity 0.15s ease;
@@ -625,8 +629,15 @@ a:hover {
   .site-nav.is-open {
     display: flex;
   }
+  .hero {
+    min-height: 280px;
+  }
   .hero--home {
     min-height: 360px;
+  }
+  .gallery,
+  .gallery--two {
+    grid-template-columns: repeat(2, 1fr);
   }
   .feature {
     grid-template-columns: 1fr;
