@@ -260,8 +260,8 @@ def render_page(slug: str, meta: dict[str, str], body_html: str) -> str:
         active = ' aria-current="page" class="nav__link is-active"' if nav_slug == slug else ' class="nav__link"'
         nav_links.append(f'<a href="{href}"{active}>{label}</a>')
     nav_links.append(
-        f'<a href="{APPLY_URL}" class="nav__cta" target="_blank" rel="noopener noreferrer">'
-        f'{"お申し込み / Apply" if lang == "ja" else "Apply"}</a>'
+        f'<a href="{APPLY_URL}" class="nav__link nav__apply" target="_blank" rel="noopener noreferrer">'
+        f'{"APPLY" if lang == "en" else "APPLY / 申込"}</a>'
     )
 
     avail_html = ""
@@ -269,12 +269,9 @@ def render_page(slug: str, meta: dict[str, str], body_html: str) -> str:
         avail_html = (
             '<div class="availability-banner">'
             '<div class="container availability-banner__inner">'
-            f'<div><strong>{html.escape(avail_title)}</strong> '
-            f'<span>{html.escape(avail_text)}</span></div>'
-            f'<div class="availability-banner__actions">'
-            f'<a class="btn btn--light" href="rooms.html">View Rooms</a>'
-            f'<a class="btn btn--accent" href="{APPLY_URL}" target="_blank" rel="noopener noreferrer">Apply Now</a>'
-            f"</div></div></div>"
+            f'<h2 class="availability-banner__title">{html.escape(avail_title)}</h2>'
+            f'<p class="availability-banner__text">{html.escape(avail_text)}</p>'
+            f'</div></div>'
         )
 
     hero_cls = "hero hero--home" if is_home else "hero"
@@ -293,30 +290,37 @@ def render_page(slug: str, meta: dict[str, str], body_html: str) -> str:
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://berkeley.casa/{'' if slug == 'index' else slug + '.html'}">
   <meta property="og:image" content="https://berkeley.casa/{html.escape(hero_img)}">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e5f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='36' fill='%23ffffff'%3EQ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Quattrocento+Sans:wght@400;700&family=Quattrocento:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23222222'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='36' fill='%23ffffff'%3EQ%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header__inner">
-      <a href="index.html" class="brand">QUAIL HOUSE</a>
-      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="header__top">
+        <a href="index.html" class="brand">QUAIL HOUSE</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
       <nav class="site-nav" aria-label="Main navigation">
         {''.join(nav_links)}
       </nav>
     </div>
   </header>
 
-  <section class="{hero_cls}" style="background-image: url('{html.escape(hero_img)}');">
-    <div class="hero__overlay"></div>
-    <div class="container hero__content">
-      <h1>{html.escape(hero_title)}</h1>
-      {sub_html}
-      {sub2_html}
-    </div>
-  </section>
+  <div class="hero-wrap">
+    <section class="{hero_cls}" style="background-image: url('{html.escape(hero_img)}');">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h1>{html.escape(hero_title)}</h1>
+        {sub_html}
+        {sub2_html}
+      </div>
+    </section>
+  </div>
 
   {avail_html}
 
