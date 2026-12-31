@@ -293,6 +293,7 @@ def render_page(slug: str, meta: dict[str, str], body_html: str) -> str:
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://berkeley.casa/{'' if slug == 'index' else slug + '.html'}">
   <meta property="og:image" content="https://berkeley.casa/{html.escape(hero_img)}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e5f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='36' fill='%23ffffff'%3EQ%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -308,7 +309,7 @@ def render_page(slug: str, meta: dict[str, str], body_html: str) -> str:
     </div>
   </header>
 
-  <section class="{hero_cls}" style="--hero-bg: url('{html.escape(hero_img)}');">
+  <section class="{hero_cls}" style="background-image: url('{html.escape(hero_img)}');">
     <div class="hero__overlay"></div>
     <div class="container hero__content">
       <h1>{html.escape(hero_title)}</h1>

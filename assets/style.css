@@ -137,7 +137,7 @@ a:hover {
   place-items: center;
   text-align: center;
   color: #fff;
-  background-image: var(--hero-bg);
+  background-color: var(--primary-dark);
   background-size: cover;
   background-position: center;
   padding: 3.5rem 1rem;
