@@ -9,9 +9,9 @@ description: Explore the North Berkeley neighborhood around Quail House — Walk
 :::card
 ## Life in North Berkeley
 
-We are located in a quiet and safe residential neighborhood near North Berkeley BART Station. We're just across the street from Cedar Rose Park and adjacent to the Ohlone Greenway, a paved bike and pedestrian path connecting directly to downtown Berkeley and Albany — great for recreation or commuting!
+We are located in a quiet, safe residential neighborhood near North Berkeley BART Station — right across the street from Cedar Rose Park and directly beside the Ohlone Greenway, a paved bike and pedestrian path connecting to downtown Berkeley and Albany.
 
-Flocks of wild turkeys and the occasional deer come visit, and they are very polite. Hummingbirds and monarch butterflies are common.
+Flocks of wild turkeys and the occasional deer wander through (they're very polite), and hummingbirds and monarch butterflies are regular visitors.
 
 :::gallery
 ![Ohlone Greenway outside Quail House](assets/images/2024-10-08-14-09-55.jpg)
@@ -32,12 +32,12 @@ Flocks of wild turkeys and the occasional deer come visit, and they are very pol
 :::grid 2
 :::tile kicker="Bike"
 ### Ohlone Greenway & Bike Boulevard
-The Ohlone Greenway provides a multi-use pathway connecting directly to downtown Berkeley, UC campus, BART, and Albany's Solano Avenue. One block from Virginia Street, a designated Bike Boulevard with car traffic diverters.
+The Ohlone Greenway provides a car-free multi-use pathway connecting directly to downtown Berkeley, UC campus (about 7 minutes by bike), BART, and Albany's Solano Avenue. One block from Virginia Street, a designated Bike Boulevard with traffic diverters.
 :::
 
 :::tile kicker="Rail"
 ### BART & Amtrak
-A 7-minute walk to North Berkeley BART Station with direct lines to San Francisco, SFO, downtown Oakland, OAK airport, and San Jose. About a mile to Berkeley Amtrak (Capitol Corridor from San Jose to Sacramento).
+A 5–7 minute walk to North Berkeley BART Station with direct lines to San Francisco, SFO, downtown Oakland, OAK airport, and San Jose. About a mile to Berkeley Amtrak (Capitol Corridor between San Jose and Sacramento).
 :::
 
 :::tile kicker="Bus Lines"
@@ -49,7 +49,7 @@ A 7-minute walk to North Berkeley BART Station with direct lines to San Francisc
 
 :::tile kicker="Car & Parking"
 ### Abundant Free Street Parking
-Street parking is free and abundant (street sweeping once per month). An off-street space is $100/month when available (currently occupied). If you don't have a car, transit and biking make daily life easy here.
+Street parking is free and abundant (street sweeping is once per month). One off-street parking space is $100/month when available (currently occupied). Without a car, biking and transit make daily life effortless here.
 :::
 :::
 
@@ -60,7 +60,7 @@ Street parking is free and abundant (street sweeping once per month). An off-str
 ### Grocery Stores
 - Cedar Market & Target for quick essentials
 - Gilman Natural Foods & Whole Foods Market on Gilman Street
-- Trader Joe's — short bike ride away on MLK Jr. Way
+- Trader Joe's — short bike ride away on Martin Luther King Jr. Way
 - Costco — 10-minute drive in Richmond (or 20-minute e-bike ride)
 - Safeway & Andronico's near downtown Berkeley
 :::
@@ -91,5 +91,5 @@ Street parking is free and abundant (street sweeping once per month). An off-str
 
 :::cta
 ## Want to explore the neighborhood in person?
-Schedule a tour of Quail House — we're available 7 days a week!
+Schedule a tour of Quail House — we're available 7 days a week.
 :::
