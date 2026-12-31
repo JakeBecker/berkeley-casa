@@ -64,5 +64,5 @@ Includes a private attached bathroom, twin bed with memory foam mattress, desk, 
 
 :::cta
 ## Ready to tour Bedroom 3?
-Fill out our short application / tour request form or email us with any questions.
+Email us to schedule an in-person or video tour — or ask any questions.
 :::

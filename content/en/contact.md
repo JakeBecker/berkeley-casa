@@ -16,10 +16,10 @@ We're available 7 days a week for in-person or video tours, and we're happy to a
 - Email: [rent@berkeley.casa](mailto:rent@berkeley.casa)
 - Languages: English & Japanese (日本語対応可)
 
-To schedule a tour or apply for Bedroom 3, please use the application form below or send us an email.
+To schedule a tour for Bedroom 3, send us an email or give us a call.
 :::
 
 :::cta
-## Ready to Apply or Schedule a Tour?
-Fill out our quick inquiry / application form and we'll follow up right away.
+## Request a Tour
+Send us an email with a few times that work for you, and we'll follow up right away.
 :::

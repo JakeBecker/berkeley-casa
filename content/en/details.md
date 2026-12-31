@@ -72,5 +72,5 @@ Shared kitchen/dining and laundry areas (no separate living room), thoughtfully 
 
 :::cta
 ## Have questions about the house?
-Reach out anytime or request a tour through our application form.
+Email us anytime to ask a question or schedule a tour.
 :::

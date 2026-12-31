@@ -260,14 +260,19 @@ def render_body(body: str, lang: str = "en", asset_prefix: str = "") -> str:
                 out.append(f'<div class="score-grid">{"".join(cards)}</div>')
             elif header.startswith("cta"):
                 inner = render_markdown_lines(block_lines, asset_prefix)
-                primary_lbl = "内見・入居を申し込む" if lang == "ja" else "Apply / Request a Tour"
-                secondary_lbl = "メールでお問い合わせ" if lang == "ja" else "Email rent@berkeley.casa"
+                if lang == "ja":
+                    primary_lbl = "メールで内見を申し込む"
+                    mailto_href = "mailto:rent@berkeley.casa?subject=Quail%20House%20%E5%86%85%E8%A6%8B%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87"
+                else:
+                    primary_lbl = "Email Us to Request a Tour"
+                    mailto_href = "mailto:rent@berkeley.casa?subject=Quail%20House%20Tour%20Request"
                 out.append(
                     f'<section class="cta-box">{inner}'
                     f'<div class="cta-box__actions">'
-                    f'<a class="btn btn--primary" href="{APPLY_URL}" target="_blank" rel="noopener noreferrer">{primary_lbl}</a>'
-                    f'<a class="btn btn--secondary" href="mailto:rent@berkeley.casa">{secondary_lbl}</a>'
-                    f"</div></section>"
+                    f'<a class="btn btn--primary" href="{mailto_href}">{primary_lbl}</a>'
+                    f"</div>"
+                    f'<p class="cta-box__email"><a href="{mailto_href}">rent@berkeley.casa</a></p>'
+                    f"</section>"
                 )
             elif header.startswith("map"):
                 out.append(

@@ -709,6 +709,23 @@ a:hover {
   margin-top: 1.25rem;
 }
 
+.cta-box__email {
+  margin: 0.7rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.cta-box__email a {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.cta-box__email a:hover {
+  color: var(--text);
+  border-bottom-color: var(--text);
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
